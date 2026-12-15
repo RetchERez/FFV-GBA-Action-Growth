@@ -21,7 +21,15 @@ Action Growth replaces traditional character EXP leveling with permanent growth 
 | 100 | 8 | 7, 13, 7, 16 | 8, 9, 8, 11 |
 | 150 | 9 | 10, 19, 13, 21 | 10, 13, 10, 16 |
 
-Party order in the table: Knight, White Mage, Monk, Thief, all using Attack.
+| Battles in the Wind Shrine | Unpatched level | 1.6 Ranks | 1.7 Ranks |
+|---|---|---|---|
+| 50 | 8 | 7, 4, 4, 4 | 7, 6, 3, 4 |
+| 100 | 9 | 13, 4, 5, 7 | 10, 8, 4, 7 |
+| 150 | 10 | 21, 4, 5, 13 | 11, 9, 4, 10 |
+
+Party order in both tables: Knight, White Mage, Monk, Thief, all using Attack. The Wind Shrine runs were made after 1.7 was released, so they are not in the README inside the ZIP.
+
+A character who rarely gets a turn barely grows: in the Wind Shrine run the Monk stayed at Rank 4 because the others ended most fights first.
 
 ## Version 1.6
 
@@ -33,7 +41,8 @@ Party order in the table: Knight, White Mage, Monk, Thief, all using Attack.
 
 Everything was run by script in a headless emulator (mGBA 0.10.5), not played by hand.
 
-- The pace table above: 150 random battles near Tule with the same inputs on the unpatched game, 1.6 and 1.7, then 150 more on 1.7 (Ranks 12, 17, 15, 19 after 300)
+- The pace tables above: 150 random battles near Tule and 150 on floor 4 of the Wind Shrine, each with the same inputs on the unpatched game, 1.6 and 1.7, then 150 more near Tule on 1.7 (Ranks 12, 17, 15, 19 after 300)
+- HP and MP were refilled by a memory write between battles in the pace runs so the party could not wear down
 - The new chances read out of the running game for every roll in five battles
 - Magic growth from casting with real spell inputs: every cast rolls on 1.6 and 1.7, only the first did on 1.5
 - 24 more random battles on 1.7 with 48 job changes between them; Rank never went down
@@ -45,7 +54,7 @@ Everything was run by script in a headless emulator (mGBA 0.10.5), not played by
 
 - Nothing was played by hand or on real hardware
 - Nothing past the Wind Shrine and the Tule area was run from a real Action Growth save
-- The pace was measured only against the weakest enemies in the game; how Rank compares later and over a whole game is an estimate
+- The pace was measured only near Tule and in the Wind Shrine, where fights end in two or three actions and nobody takes real damage; how Rank compares in areas with long fights and over a whole game is an estimate
 - The boss fights whose lines 1.6 fixed were not played
 - Krile taking over from Galuf was not run
 - Galuf versus Exdeath is still unverified, as in 1.4
