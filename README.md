@@ -72,3 +72,7 @@ Patched ROM CRC32: `200214ED`
 ## Older versions
 
 The v1.0 to v1.6 ZIPs stay in this repository for reference. Version 1.5 stopped Combat Rank from dropping on a job change ([issue #2](https://github.com/RetchERez/FFV-GBA-Action-Growth/issues/2)). Version 1.0 worked out Rank from stats that still included the current job's bonuses, so a first job could push a character past Rank 12 with very high HP ([issue #1](https://github.com/RetchERez/FFV-GBA-Action-Growth/issues/1)); 1.1 and later do not.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
